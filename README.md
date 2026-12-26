@@ -12,3 +12,5 @@ Late validation checks the 140 character ceiling and required fragments.
 Late readback verification asserts the written file matches the line exactly.
 Late usage: python3 main.py with MAKEFUN_OUTPUT_DIR set to a writable folder.
 The live badges above track this late entry's bounty, rank, and reward.
+
+Entry line is printed by main.py.
